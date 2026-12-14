@@ -1,12 +1,13 @@
 cask "fanmac" do
-  version "1.0.1"
-  sha256 "cccc1b80a04acee3b6461a085e7dd8fd4b9a116edd810c2dd341f318c80c1d89"
+  version "1.0.2"
+  sha256 "772de89ce659d56993789069403409c948cdfbdbe9800ee57e0de5a9fe53454d"
 
   url "https://github.com/ardhitama/homebrew-tap/releases/download/fanmac-v#{version}/fanmac-macos.tar.gz"
   name "FanMac"
   desc "Monitor temperatures and control fan speeds from the menu bar"
   homepage "https://github.com/ardhitama/fanmac"
 
+  depends_on arch: :arm64
   depends_on macos: :tahoe
 
   app "FanMac.app"
@@ -22,7 +23,6 @@ cask "fanmac" do
       trash:  [
         "~/Library/Application Support/FanMac",
         "~/Library/Preferences/com.ardhitama.fanmac.app.plist",
-        "~/Library/Preferences/tests.fan.plist",
       ]
 
   caveats <<~EOS
