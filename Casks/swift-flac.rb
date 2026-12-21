@@ -1,6 +1,6 @@
 cask "swift-flac" do
-  version "1.0.0"
-  sha256 "ba2d7c1a47d885cbdc4f35da6945bf38c9ffcbae1ea674be32704525a6aeb15e"
+  version "1.0.1"
+  sha256 "401d4de58f680b2e0ee25eb097cac09c88c0a56a4cd2201e54586123b76e1e6c"
 
   url "https://github.com/ardhitama/homebrew-tap/releases/download/swift-flac-v#{version}/swift-flac-macos.tar.gz"
   name "SwiftFLAC"
