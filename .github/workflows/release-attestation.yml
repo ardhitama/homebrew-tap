@@ -14,7 +14,7 @@ permissions:
 
 jobs:
   attest:
-    if: startsWith(github.event.release.tag_name, 'fanmac-v')
+    if: startsWith(github.event.release.tag_name, 'fanmac-v') || startsWith(github.event.release.tag_name, 'swift-flac-v')
     runs-on: ubuntu-24.04
     steps:
       # Just after publication, GitHub's tag view of a release, which
