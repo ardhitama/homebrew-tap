@@ -1,6 +1,6 @@
 cask "fanmac" do
-  version "1.0.8"
-  sha256 "cf6c9aa19b7dff58409442a53836d960ef789593b813aa6a2db3c61346cd55e9"
+  version "1.0.9"
+  sha256 "ecb59834b843dac097fee67202ff4ad6644757d346cfa8b9d2c5475d4d328f39"
 
   url "https://github.com/ardhitama/homebrew-tap/releases/download/fanmac-v#{version}/fanmac-macos.tar.gz"
   name "FanMac"
